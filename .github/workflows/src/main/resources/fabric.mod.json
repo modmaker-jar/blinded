@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "blindmode",
+  "version": "1.0.0",
+  "name": "Blind Mode",
+  "description": "Правый Ctrl = слепота на 10 сек, кулдаун 15 сек.",
+  "authors": ["MYMANYHATERS"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/blindmode/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.blindmode.BlindModeMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1"
+  }
+}
+
+
